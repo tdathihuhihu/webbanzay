@@ -1,0 +1,655 @@
+.trang-ch {
+  background-color: #ffffff;
+  overflow: hidden;
+  width: 100%;
+  min-height: 5000px;
+  position: relative;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.trang-ch .banner {
+  position: absolute;
+  top: 207px;
+  left: 0;
+  width: 1470px;
+  height: 561px;
+}
+
+.trang-ch .rectangle {
+  position: absolute;
+  top: 4400px;
+  left: -11px;
+  width: 2880px;
+  height: 623px;
+  background-color: #191919;
+}
+
+.trang-ch .header {
+  position: absolute;
+  top: -26px;
+  left: -29px;
+  width: 1495px;
+  height: 76px;
+  background-color: #000000;
+}
+
+.trang-ch .div {
+  position: absolute;
+  top: 150px;
+  left: -29px;
+  width: 1495px;
+  height: 80px;
+  background-color: #000000;
+}
+
+.trang-ch .header-2 {
+  position: absolute;
+  top: 50px;
+  left: 0;
+  width: 1470px;
+  height: 100px;
+  background-color: #ffffff;
+}
+
+.trang-ch .logo {
+  position: absolute;
+  top: 58px;
+  left: 15px;
+  width: 273px;
+  height: 85px;
+  aspect-ratio: 3.23;
+}
+
+.trang-ch .produce {
+  position: absolute;
+  top: 2940px;
+  left: 0;
+  width: 1440px;
+  height: 700px;
+  background-color: #ffffff;
+}
+
+.trang-ch .header-3 {
+  top: 730px;
+  width: 1495px;
+  position: absolute;
+  left: -29px;
+  height: 80px;
+  background-color: #000000;
+}
+
+.trang-ch .img {
+  position: absolute;
+  top: 1660px;
+  left: 0;
+  width: 1440px;
+  height: 700px;
+}
+
+.trang-ch .icon-gio-hang {
+  position: absolute;
+  top: 85px;
+  left: 1095px;
+  width: 30px;
+  height: 30px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.trang-ch .icon-user {
+  position: absolute;
+  top: 85px;
+  left: 1185px;
+  width: 30px;
+  height: 30px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.trang-ch .icon-tim-kiem {
+  position: absolute;
+  top: 85px;
+  left: 1275px;
+  width: 30px;
+  height: 30px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.trang-ch .rectangle-2 {
+  position: absolute;
+  top: 810px;
+  left: 0;
+  width: 1440px;
+  height: 850px;
+  background-color: #ffffff;
+}
+
+.trang-ch .text-wrapper {
+  position: absolute;
+  top: 3001px;
+  left: 362px;
+  width: 716px;
+  font-family: "Commissioner-Light", Helvetica;
+  font-weight: 300;
+  color: #000000;
+  font-size: 64px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.trang-ch .text-wrapper-2 {
+  position: absolute;
+  top: 2451px;
+  left: 362px;
+  width: 716px;
+  font-family: "Commissioner-Light", Helvetica;
+  font-weight: 300;
+  color: #000000;
+  font-size: 64px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.trang-ch .header-4 {
+  top: 3640px;
+  width: 1499px;
+  position: absolute;
+  left: -29px;
+  height: 80px;
+  background-color: #000000;
+}
+
+.trang-ch .header-5 {
+  position: absolute;
+  top: 4320px;
+  left: -29px;
+  width: 1499px;
+  height: 80px;
+  background-color: #000000;
+}
+
+.trang-ch .text-wrapper-3 {
+  top: 865px;
+  left: 15px;
+  width: 716px;
+  color: #000000;
+  font-size: 64px;
+  position: absolute;
+  font-family: "Commissioner-Light", Helvetica;
+  font-weight: 300;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.trang-ch .menu-icon {
+  position: absolute;
+  top: 85px;
+  left: 1365px;
+  width: 30px;
+  height: 30px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.trang-ch .giay {
+  position: absolute;
+  top: 810px;
+  left: 1254px;
+  width: 186px;
+  height: 191px;
+  aspect-ratio: 0.97;
+  object-fit: cover;
+}
+
+.trang-ch .frame {
+  width: 1320px;
+  height: 600px;
+  align-items: center;
+  top: 998px;
+  left: 56px;
+  overflow: hidden;
+  overflow-x: scroll;
+  display: flex;
+  position: absolute;
+}
+
+.trang-ch .frame::-webkit-scrollbar {
+  width: 0;
+  display: flex;
+  overflow-x: scroll;
+  gap: 10px;
+}
+
+.trang-ch .element {
+  position: relative;
+  width: 480px;
+  height: 600px;
+  aspect-ratio: 0.8;
+  object-fit: cover;
+}
+
+.trang-ch .element-2 {
+  position: relative;
+  width: 486px;
+  height: 600px;
+  aspect-ratio: 0.81;
+  object-fit: cover;
+}
+
+.trang-ch .DM-DPB {
+  left: 15px;
+  position: absolute;
+  top: 3140px;
+  width: 450px;
+  height: 400px;
+}
+
+.trang-ch .text-wrapper-4 {
+  position: absolute;
+  top: 3177px;
+  left: 100px;
+  width: 280px;
+  font-family: "Commissioner-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.trang-ch .text-wrapper-5 {
+  position: absolute;
+  top: 3318px;
+  left: 113px;
+  width: px;
+  font-family: "Commissioner-Light", Helvetica;
+  font-weight: 300;
+  color: #ffffff;
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.trang-ch .text-wrapper-6 {
+  position: absolute;
+  top: 3389px;
+  left: 148px;
+  width: px;
+  font-family: "Commissioner-Light", Helvetica;
+  font-weight: 300;
+  color: #ffffff;
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.trang-ch .text-wrapper-7 {
+  position: absolute;
+  top: 3460px;
+  left: 98px;
+  width: px;
+  font-family: "Commissioner-Light", Helvetica;
+  font-weight: 300;
+  color: #ffffff;
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.trang-ch .text-wrapper-8 {
+  position: absolute;
+  top: 3248px;
+  left: 155px;
+  width: px;
+  font-family: "Commissioner-Light", Helvetica;
+  font-weight: 300;
+  color: #ffffff;
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.trang-ch .DM-NAM {
+  left: 495px;
+  position: absolute;
+  top: 3140px;
+  width: 450px;
+  height: 400px;
+}
+
+.trang-ch .text-wrapper-9 {
+  left: 580px;
+  position: absolute;
+  top: 3177px;
+  width: 280px;
+  font-family: "Commissioner-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.trang-ch .text-wrapper-10 {
+  top: 3248px;
+  left: 610px;
+  width: px;
+  color: #ffffff;
+  font-size: 30px;
+  position: absolute;
+  font-family: "Commissioner-Light", Helvetica;
+  font-weight: 300;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.trang-ch .text-wrapper-11 {
+  position: absolute;
+  top: 3318px;
+  left: 620px;
+  width: px;
+  font-family: "Commissioner-Light", Helvetica;
+  font-weight: 300;
+  color: #ffffff;
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.trang-ch .text-wrapper-12 {
+  position: absolute;
+  top: 3388px;
+  left: 640px;
+  width: px;
+  font-family: "Commissioner-Light", Helvetica;
+  font-weight: 300;
+  color: #ffffff;
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.trang-ch .DM-NU {
+  left: 975px;
+  position: absolute;
+  top: 3140px;
+  width: 450px;
+  height: 400px;
+}
+
+.trang-ch .text-wrapper-13 {
+  left: 1060px;
+  position: absolute;
+  top: 3177px;
+  width: 280px;
+  font-family: "Commissioner-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.trang-ch .text-wrapper-14 {
+  position: absolute;
+  top: 3248px;
+  left: 1090px;
+  width: px;
+  font-family: "Commissioner-Light", Helvetica;
+  font-weight: 300;
+  color: #ffffff;
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.trang-ch .text-wrapper-15 {
+  position: absolute;
+  top: 3318px;
+  left: 1100px;
+  width: px;
+  font-family: "Commissioner-Light", Helvetica;
+  font-weight: 300;
+  color: #ffffff;
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.trang-ch .text-wrapper-16 {
+  position: absolute;
+  top: 3389px;
+  left: 1120px;
+  width: px;
+  font-family: "Commissioner-Light", Helvetica;
+  font-weight: 300;
+  color: #ffffff;
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.trang-ch .anh-dai {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  position: absolute;
+  top: 3720px;
+  left: 0;
+  overflow-y: hidden;
+  overflow-x: scroll;
+  
+}
+
+.trang-ch .anh-dai::-webkit-scrollbar {
+  width: 0;
+  display: flex;
+  overflow-x: scroll;
+}
+
+.trang-ch .element-3 {
+  position: relative;
+  width: 481px;
+  height: 600px;
+  aspect-ratio: 0.8;
+  object-fit: cover;
+}
+
+.trang-ch .copyright-magna {
+  position: absolute;
+  top: 4850px;
+  left: 15px;
+  width: 1410px;
+  font-family: "Commissioner-Light", Helvetica;
+  font-weight: 300;
+  color: #ffffff;
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.trang-ch .image-wrapper {
+  flex-direction: column;
+  width: 320px;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px;
+  top: 2620px;
+  left: 1010px;
+  display: flex;
+  position: absolute;
+}
+
+.trang-ch .img-2 {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  aspect-ratio: 1.07;
+  object-fit: cover;
+}
+
+.trang-ch .converse-x-hello-wrapper {
+  flex-direction: column;
+  width: 320px;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px;
+  top: 2620px;
+  left: 710px;
+  display: flex;
+  position: absolute;
+}
+
+.trang-ch .converse-x-NARUTO-wrapper {
+  flex-direction: column;
+  width: 320px;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px;
+  top: 2620px;
+  left: 411px;
+  display: flex;
+  position: absolute;
+}
+
+.trang-ch .converse-x-COCA-COLA-wrapper {
+  flex-direction: column;
+  width: 320px;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px;
+  top: 2620px;
+  left: 111px;
+  display: flex;
+  position: absolute;
+}
+
+.trang-ch .rectangle-3 {
+  position: absolute;
+  top: 0;
+  left: 1477px;
+  width: 580px;
+  height: 5098px;
+  background-color: #ffffff;
+  box-shadow: 0px 4px 7.5px 15px #0000001a;
+}
+
+.trang-ch .menu-icon-2 {
+  position: absolute;
+  top: 405px;
+  left: 7512px;
+  width: 30px;
+  height: 30px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.trang-ch .text-wrapper-17 {
+  position: absolute;
+  top: 172px;
+  left: 1562px;
+  font-family: "Commissioner-Light", Helvetica;
+  font-weight: 300;
+  color: #000000;
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.trang-ch .text-wrapper-18 {
+  position: absolute;
+  top: 525px;
+  left: 1562px;
+  font-family: "Commissioner-Light", Helvetica;
+  font-weight: 300;
+  color: #000000;
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.trang-ch .text-wrapper-19 {
+  position: absolute;
+  top: 407px;
+  left: 1562px;
+  font-family: "Commissioner-Light", Helvetica;
+  font-weight: 300;
+  color: #000000;
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.trang-ch .text-wrapper-20 {
+  position: absolute;
+  top: 466px;
+  left: 1562px;
+  font-family: "Commissioner-Light", Helvetica;
+  font-weight: 300;
+  color: #000000;
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.trang-ch .text-wrapper-21 {
+  position: absolute;
+  top: 348px;
+  left: 1562px;
+  font-family: "Commissioner-Light", Helvetica;
+  font-weight: 300;
+  color: #000000;
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.trang-ch .text-wrapper-22 {
+  position: absolute;
+  top: 230px;
+  left: 1562px;
+  font-family: "Commissioner-Light", Helvetica;
+  font-weight: 300;
+  color: #000000;
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.trang-ch .text-wrapper-23 {
+  position: absolute;
+  top: 289px;
+  left: 1562px;
+  font-family: "Commissioner-Light", Helvetica;
+  font-weight: 300;
+  color: #000000;
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
